@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cvsteps.github.io/sitemap.xml
+Sitemap: https://cvsteps.github.io/honest-cv-skills/sitemap.xml
+Sitemap: https://cvsteps.github.io/honest-ats-check/sitemap.xml
+Sitemap: https://cvsteps.github.io/fair-resume-screen/sitemap.xml

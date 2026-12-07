@@ -1,0 +1,12 @@
+# CV Steps open source
+
+> Three small open-source tools for honest CVs and fair resume screening, built beside CV Steps (https://cvsteps.com). Code MIT, docs CC BY 4.0. No tool promises a job, interview, reply or ATS pass.
+
+## Tools
+- [honest-cv-skills](https://cvsteps.github.io/honest-cv-skills/): four agent skills (SKILL.md) that write a CV only from your own words and tag every line with its source
+- [honest-ats-check](https://cvsteps.github.io/honest-ats-check/): offline ATS resume checker, no AI, no upload
+- [fair-resume-screen](https://cvsteps.github.io/fair-resume-screen/): explainable resume screening support for recruiters, no scores or rejections
+
+## Optional
+- [GitHub organisation](https://github.com/cvsteps)
+- [CV Steps](https://cvsteps.com)
